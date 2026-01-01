@@ -1,0 +1,142 @@
+################################################################################
+# OS cruft
+################################################################################
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS (in case you or a collaborator builds on mac)
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+################################################################################
+# Java / IntelliJ IDEA
+################################################################################
+# IntelliJ project files
+.idea/
+*.iml
+*.iws
+
+# IntelliJ outputs
+out/
+out/**/*
+out/artifacts/
+
+# Common Java build outputs
+build/
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Gradle
+.gradle/
+**/build/
+
+# Maven
+.mvn/timing.properties
+# (Keep the Maven wrapper scripts if you add them)
+#!.mvn/wrapper/maven-wrapper.jar
+#!mvnw
+#!mvnw.cmd
+
+# JVM crash logs / profiles
+hs_err_pid*
+replay_pid*
+*.hprof
+
+################################################################################
+# Visual Studio 2019 / MSVC (native DLL)
+################################################################################
+# VS user/workspace
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build directories (common names)
+[Bb]in/
+[Oo]bj/
+Debug*/
+Release*/
+x64/
+x86/
+ARM*/
+ARM64*/
+
+# Intermediate/DB/caches
+ipch/
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# Compiler/intermediate files
+*.obj
+*.iobj
+*.ipdb
+*.pdb
+*.idb
+*.ilk
+*.pch
+*.sbr
+*.tlh
+*.tli
+*.tlog/
+*.lastbuildstate
+*.log
+*.tmp
+*.tmp_proj
+*.rsp
+
+# Build artifacts
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Old VS DB formats
+*.sdf
+*.cachefile
+*.opensdf
+*.ncb
+*.bsc
+
+################################################################################
+# CMake (if you add it later or use CLion)
+################################################################################
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+CTestTestfile.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+Testing/
+
+################################################################################
+# Archives / misc
+################################################################################
+*.zip
+*.7z
+*.tar
+*.gz
+
+################################################################################
+# Project-specific choices (uncomment if desired)
+################################################################################
+# If you AUTOGENERATE JNI headers via `javac -h`, you might ignore them;
+# if you PREFER to version them, leave these commented out.
+#native/com_miniz_Miniz.h
+
+# If you intentionally publish built JARs or DLLs in a releases folder,
+# add exceptions like:
+#!releases/**
