@@ -6,6 +6,8 @@ A tiny Java JNI wrapper around [miniz] that can:
 - compress **a directory → zip (recursive)**
 - decompress **zip → directory**
 
+For information about miniz see github.com/richgel999/miniz
+
 Windows-first (VS2019 + IntelliJ). x64 only for now.
 
 ---
